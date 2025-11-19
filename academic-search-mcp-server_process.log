@@ -1,0 +1,6 @@
+[2025-11-19 17:00] [开始] 项目分析: academic-search-mcp-server
+[2025-11-19 17:00] [成功] 项目分析完成: Python项目，FastMCP框架，3个工具，stdio协议
+[2025-11-19 17:00] [成功] 配置文件修改: pyproject.toml name改为iflow-mcp_academic-search，添加project.scripts
+[2025-11-19 17:01] [成功] 修复入口点: 添加run_server函数作为project.scripts入口
+[2025-11-19 17:01] [成功] 构建完成: dist/iflow_mcp_academic_search-0.1.0-py3-none-any.whl
+[2025-11-19 17:03] [成功] 本地测试通过: 成功检测到3个工具(search_papers, fetch_paper_details, search_by_topic)

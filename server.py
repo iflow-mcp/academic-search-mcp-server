@@ -209,6 +209,10 @@ async def search_by_topic(topic: str, year_start: int = None, year_end: int = No
         return f"Error searching papers!"
 
 
+def run_server():
+    """Entry point for the MCP server."""
+    mcp.run(transport='stdio')
+
 if __name__ == "__main__":
     # Initialize and run the server
-    mcp.run(transport='stdio')
+    run_server()
